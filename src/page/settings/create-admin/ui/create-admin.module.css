@@ -1,0 +1,4 @@
+.upload :global(.ant-upload) {
+  width: 168px !important;
+  height: 168px !important;
+}

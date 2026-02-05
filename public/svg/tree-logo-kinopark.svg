@@ -1,0 +1,46 @@
+ <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect width="24" height="24" />
+      <circle
+        cx="19.423"
+        cy="14.5328"
+        r="2.61333"
+        fill="white"
+        stroke="#221818"
+        stroke-width="1.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <circle
+        cx="14.6298"
+        cy="13.2743"
+        r="3.87188"
+        fill="white"
+        stroke="#221818"
+        stroke-width="1.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <circle
+        cx="7.37308"
+        cy="11.373"
+        r="5.7731"
+        fill="white"
+        stroke="#221818"
+        stroke-width="1.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M7.3731 13.9439V19.1388M14.4692 15.3292V19.1388M19.4766 17.0068V19.1388"
+        stroke="black"
+        stroke-width="1.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>

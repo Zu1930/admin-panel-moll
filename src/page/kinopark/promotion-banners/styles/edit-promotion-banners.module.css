@@ -1,0 +1,85 @@
+.containerUp {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px;
+  gap: 8px;
+}
+.selectsContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.select {
+  display: flex;
+  flex-direction: column;
+  min-width: 257px;
+}
+
+.checkbox {
+  color: #3c4254;
+  font-weight: 400;
+  border: 1px solid #e4e6ed;
+  border-radius: 8px;
+  padding: 12px;
+  height: 48px;
+  min-width: 155px;
+}
+.languegConmtainer {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+.contentLangueg {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px;
+  gap: 8px;
+}
+.headerSegments {
+  width: 100%;
+  height: 40px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px;
+}
+.actions {
+  display: flex;
+  justify-content: end;
+  gap: 8px;
+  margin: 0 0 16px 0;
+}
+.button_discard,
+.button_save {
+  width: 86px;
+  height: 40px;
+}
+.button_discard:hover,
+.button_save:hover {
+  color: #e65896 !important;
+  background-color: inherit !important;
+  border-color: #e65896 !important;
+}
+.button_discard {
+  border: solid 1px #e65896;
+  border-radius: 8px;
+  color: #e65896;
+}
+.button_save {
+  border: solid 1px transparent;
+  border-radius: 8px;
+  background-color: #e65896;
+  color: white;
+}
+.containerSegmentedLng {
+  width: 100%;
+  background-color: white;
+  border-radius: 8px;
+  padding: 12px;
+}

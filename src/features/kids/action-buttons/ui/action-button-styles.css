@@ -1,0 +1,23 @@
+.approve-btn {
+  border-color: #00c288;
+  color: #00c288;
+  font-weight: 500;
+}
+
+.approve-btn:hover {
+  background-color: rgba(0, 194, 136, 0.05) !important;
+  border-color: #00c288 !important;
+  color: #00c288 !important;
+}
+
+.reject-btn {
+  border-color: #ff4d4f;
+  color: #ff4d4f;
+  font-weight: 500;
+}
+
+.reject-btn:hover {
+  background-color: rgba(255, 77, 79, 0.05) !important;
+  border-color: #ff4d4f !important;
+  color: #ff4d4f !important;
+}

@@ -1,0 +1,85 @@
+.create_event_contrainer {
+  font-family: Poppins;
+  display: flex;
+  width: 100%;
+  gap: 8px;
+  flex-direction: column;
+  background-color: white;
+  padding: 16px 12px;
+  border: solid 1px transparent;
+  border-radius: 8px;
+}
+.actions {
+  display: flex;
+  justify-content: end;
+  gap: 8px;
+  margin: 32px 0 16px 0;
+}
+.button_discard,
+.button_save {
+  width: 86px;
+  height: 40px;
+}
+.button_save {
+  background-color: #e65896 !important;
+}
+
+.button_discard:hover,
+.button_save:hover {
+  color: white !important;
+  /* background-color: #e65896 !important; */
+  border-color: #e65896 !important;
+}
+.button_discard {
+  border: solid 1px #e65896;
+  border-radius: 8px;
+  color: #e65896;
+}
+.button_save {
+  border: solid 1px transparent;
+  border-radius: 8px;
+  background-color: #d1d5e3;
+  color: white;
+}
+.content {
+  display: flex;
+  gap: 16px;
+}
+.selects,
+.date_and_checkbox {
+  display: flex;
+  gap: 8px;
+}
+
+.type_select,
+.category_select,
+.link_input_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.is_top_container {
+  display: flex;
+  align-items: center;
+  width: 255px;
+  height: 40px;
+  background-color: white;
+  border: solid 1px #e4e6ed;
+  border-radius: 8px;
+  padding: 4px 11px;
+}
+.content_left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+.form_eng {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.selectCategories .ant-select-item-option-state {
+  display: none !important;
+}

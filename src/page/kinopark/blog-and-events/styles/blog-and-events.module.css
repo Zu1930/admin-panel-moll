@@ -1,0 +1,23 @@
+.create_product_button {
+  display: flex;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background-color: #eb4ca4;
+  border: none;
+  height: 40px;
+  font-weight: 500;
+  align-items: center;
+}
+.create_product_button span {
+  display: flex;
+}
+
+.create_product_button:hover {
+  background-color: #eb4ca4 !important;
+}
+
+.option_contrainer {
+  display: flex;
+  justify-content: end;
+  margin: 0 32px 16px 32px;
+}

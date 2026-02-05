@@ -1,0 +1,83 @@
+/* order-details.css */
+.order-collapse .panel-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px 8px 16px;
+  border: 1px solid #eee;
+}
+.order-collapse .ant-collapse-header {
+  padding: 12px 8px !important;
+}
+.panel-title {
+  font-weight: 700;
+  color: #e65896; /* розовый заголовок как в макете */
+}
+
+/* Descriptions стилизация под серые блоки */
+.od-desc.ant-descriptions-bordered .ant-descriptions-view {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.od-desc .ant-descriptions-item-label,
+.od-desc .ant-descriptions-item-content {
+  padding: 12px 14px !important;
+  background: #f7f8fb; /* серый фон строк */
+  border: none !important;
+}
+.od-desc .ant-descriptions-row + .ant-descriptions-row .ant-descriptions-item-label,
+.od-desc .ant-descriptions-row + .ant-descriptions-row .ant-descriptions-item-content {
+  border-top: 1px solid #eceff5 !important; /* мягкое разделение строк */
+}
+
+.note-box {
+  background: #f3f5fa;
+  border-radius: 8px;
+  padding: 12px;
+  white-space: pre-wrap;
+  color: #333;
+}
+
+.status-tag {
+  border-radius: 999px;
+  background: #ffe3ef;
+  border: 1px solid #ffb8d1;
+  color: #e65896;
+  padding: 2px 10px;
+  font-weight: 600;
+}
+
+.od-select .ant-select-selector {
+  border-radius: 12px !important;
+}
+
+.save-btn {
+  margin-top: 12px;
+  background: #e65896;
+  border-color: #e65896;
+}
+.save-btn:hover,
+.save-btn:focus {
+  background: #d94e8b;
+  border-color: #d94e8b;
+}
+
+.od-amount-currency {
+  opacity: 0.7;
+}
+/* Убираем внешнюю границу Collapse */
+.ant-collapse {
+  border: none !important;
+  border-radius: 12px; /* или 16px, если хочешь сильнее скруглить */
+  background: transparent; /* убираем фон, чтобы панели были отдельными карточками */
+}
+
+/* Скругляем панели внутри */
+.ant-collapse > .ant-collapse-item {
+  border: none !important;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 12px; /* расстояние между карточками */
+  background: #fff; /* фон панелей */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}

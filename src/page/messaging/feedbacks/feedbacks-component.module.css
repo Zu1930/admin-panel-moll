@@ -1,0 +1,18 @@
+.root {
+  font-family: Poppins;
+}
+.container {
+  padding: 24px;
+}
+
+.segmented {
+  padding: 4px;
+  background-color: white;
+}
+.content {
+  margin-top: 24px;
+}
+.segmented :global(.ant-segmented-item-selected) {
+  background-color: #e64b92 !important;
+  color: white !important;
+}

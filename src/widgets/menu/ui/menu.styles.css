@@ -1,0 +1,22 @@
+.sidebar-menu .ant-menu-item {
+  height: 48px;
+  line-height: 48px;
+}
+
+.sidebar-menu .ant-menu-item-selected {
+  background: #fff !important;
+  position: relative;
+  color: #000;
+  font-weight: 500;
+}
+
+.sidebar-menu .ant-menu-item-selected::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 4px;
+  background: #d94ea8;
+  border-radius: 0 6px 6px 0;
+}

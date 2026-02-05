@@ -1,0 +1,52 @@
+.button_container {
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+}
+.button_discard,
+.button_save {
+  width: 86px;
+  height: 40px;
+}
+.button_discard:hover,
+.button_save:hover {
+  color: inherit !important;
+  background-color: inherit !important;
+  border-color: inherit !important;
+}
+.button_discard {
+  border: solid 1px #e65896;
+  border-radius: 8px;
+  color: #e65896;
+}
+.button_save {
+  border: solid 1px transparent;
+  border-radius: 8px;
+  background-color: #d1d5e3;
+  color: white;
+}
+.content_left {
+  width: 100%;
+  height: 372px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 16px 12px;
+}
+.select_container {
+  display: flex;
+  justify-content: space-around;
+}
+.checkbox_container {
+  display: flex;
+  justify-content: space-between;
+}
+.checkbox_promocode,
+.checkbox_trailer {
+  border: 1px solid #e4e6ed;
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 100%;
+}

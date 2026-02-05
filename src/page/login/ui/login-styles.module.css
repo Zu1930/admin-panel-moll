@@ -1,0 +1,130 @@
+.login_wrapper {
+  height: 100vh;
+  width: 100vw;
+  background-color: #f6f6f9;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+}
+
+.login_images_container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+}
+
+.login_images {
+  width: 100%;
+  object-fit: cover;
+}
+
+.login_content_container {
+  margin: 0;
+  padding: 0;
+  width: 447px;
+  height: 575px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.login_form {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  gap: 16px;
+
+  h1 {
+    font-weight: 500;
+    font-size: 24px;
+  }
+
+  p {
+    font-weight: 400;
+  }
+}
+
+.login_form_section {
+  width: 383px;
+}
+
+.login_form_item {
+  height: 48px;
+  border-radius: 12px;
+}
+.login_form_button {
+  height: 48px;
+  background-color: #e65896;
+  border-radius: 12px;
+}
+
+.success_wrapper {
+  height: 100vh;
+  width: 100vw;
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success_content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.success_text {
+  font-size: 32px;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-bottom: 40px;
+}
+
+.success_circle {
+  width: 120px;
+  height: 120px;
+  background-color: #bcf4de;
+  border-radius: 50%;
+  animation: pulse 2s ease forwards;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success_circle_second {
+  width: 60px;
+  height: 60px;
+  background-color: #3dd198;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success_circle_icon {
+  width: 35px;
+  height: 26px;
+  color: #1a9161;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(0.7);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}

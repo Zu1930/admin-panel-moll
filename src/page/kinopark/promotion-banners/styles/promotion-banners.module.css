@@ -1,0 +1,19 @@
+.edit_pencil_button {
+  cursor: pointer;
+}
+
+.create_banners_button {
+  display: flex;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background-color: #eb4ca4;
+  border: none;
+  height: 40px;
+  font-weight: 500;
+  align-items: center;
+}
+.option_container_banners {
+  display: flex;
+  justify-content: end;
+  margin: 16px 0 16px 0;
+}

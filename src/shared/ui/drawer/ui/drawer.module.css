@@ -1,0 +1,8 @@
+:global(.ant-drawer-content-wrapper) {
+  box-shadow: none !important;
+  border-radius: 25px !important;
+  margin: 28px !important;
+}
+:global(.ant-drawer-header) {
+  border-bottom: none !important;
+}

@@ -1,0 +1,27 @@
+.button_add_promo_code,
+.button_expire_all,
+.button_upload {
+  border: solid 1px #e65896;
+  border-radius: 8px;
+  color: #e65896;
+  padding: 8px 16px;
+  height: 40px;
+  font-family: Poppins;
+}
+.button_add_promo_code:hover,
+.button_expire_all:hover,
+.button_upload:hover {
+  color: #e65896 !important;
+  background-color: inherit !important;
+  border-color: #e65896 !important;
+}
+.modal_title,
+.modal_title_upload {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+.trush_input {
+  border: none;
+  padding: 0;
+}
